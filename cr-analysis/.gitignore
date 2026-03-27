@@ -1,0 +1,53 @@
+# Credentials and secrets
+*.json
+*credentials*
+.env
+.env.*
+!.env.example
+
+# Service account keys
+*-key.json
+service-account*.json
+
+# Google Cloud
+.gcloud/
+application_default_credentials.json
+
+# Query results and exports
+*.csv
+*.parquet
+results/
+exports/
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS
+Thumbs.db
